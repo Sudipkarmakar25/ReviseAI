@@ -28,7 +28,7 @@ function HomePage() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:8080/api/review", {
+      const response = await fetch("https://reviseai-backend-c2c2.onrender.com/api/review", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
