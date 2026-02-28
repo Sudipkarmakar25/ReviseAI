@@ -8,6 +8,7 @@ import cppIcon from "../assets/C++ image.png";
 import jsIcon from "../assets/Javascript image.png";
 import tsIcon from "../assets/ts image.png";
 import goIcon from "../assets/go image.png";
+import kotlinIcon from "../assets/Kotlin Image.webp"
 
 const LanguagesSidebar = ({ language, setLanguage }) => {
   const languages = [
@@ -53,6 +54,11 @@ const LanguagesSidebar = ({ language, setLanguage }) => {
       label: "Go",
       color: "from-cyan-500 to-teal-600"
     },
+    {
+      id:"Kotlin",
+      label:"Kotlin",
+      icon:kotlinIcon
+    }
   ];
 
   return (
